@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-02",
+  "status": "INCOMPLETE",
+  "observations": [
+    {
+      "id": "cve-2026-125615",
+      "date": "2026-12-01",
+      "country": "JP",
+      "sector": "CMS",
+      "fact": "提供元が悪用を観測し修正版を公開。クラウド版は更新済みと説明。国内被害数は不明。",
+      "sources": [
+        "https://www.sixapart.jp/press_releases/2026/12/01-1100.html",
+        "https://www.jpcert.or.jp/english/",
+        "https://www.ipa.go.jp/security/security-alert/index.html"
+      ],
+      "observed": "2026-12-02",
+      "verification": "primary-source-confirmed",
+      "publication": "pending",
+      "attribution": null,
+      "relatedArticleId": null
+    },
+    {
+      "id": "iij-mailsaas-20261130",
+      "date": "2026-11-30",
+      "country": "JP",
+      "sector": "通信",
+      "fact": "ISP向けメール基盤で不正アクセス。最大13事業者、309342件のメール認証情報が対象となり得る。実際の取得数は調査中。",
+      "sources": [
+        "https://www.iij.ad.jp/news/pressrelease/2026/1130.html",
+        "https://www.iij.ad.jp/en/news/pressrelease/2026/1130.html"
+      ],
+      "observed": "2026-12-02",
+      "verification": "primary-source-confirmed",
+      "publication": "pending",
+      "attribution": null,
+      "relatedArticleId": null
+    },
+    {
+      "id": "cydas-20261125",
+      "date": "2026-12-01",
+      "country": "JP",
+      "sector": "人事",
+      "fact": "続報で顧客10社関連2222ファイルの取得を確認。実人数不明。",
+      "sources": [
+        "https://www.whi-holdings.co.jp/ja/news/news-20261201.html",
+        "https://www.whi-holdings.co.jp/ja/news/news-20261125.html"
+      ],
+      "observed": "2026-12-02",
+      "verification": "primary-source-confirmed",
+      "publication": "pending",
+      "attribution": null,
+      "relatedArticleId": null
+    },
+    {
+      "id": "arcadia-ansin-20261013",
+      "date": "2026-12-01",
+      "country": "JP",
+      "sector": "行政・通信",
+      "fact": "函館市が最終調査結果を案内。外部持ち出しの痕跡や漏えい情報は確認されず、配信再開済み。",
+      "sources": [
+        "https://www.city.hakodate.hokkaido.jp/docs/2026113000094/"
+      ],
+      "observed": "2026-12-02",
+      "verification": "primary-source-confirmed",
+      "publication": "pending",
+      "attribution": null,
+      "relatedArticleId": null
+    }
+  ],
+  "coverage": "国内一次資料中心、全観測網未完了",
+  "pending": [
+    "記事完成版",
+    "JCTI再評価",
+    "過去履歴補完",
+    "未来予測台帳初期化"
+  ],
+  "research": {
+    "hypothesis": "委託・共有管理面の集中が影響範囲を拡大する可能性",
+    "support": [
+      "iij-mailsaas-20261130",
+      "cydas-20261125"
+    ],
+    "counterEvidence": [
+      "arcadia-ansin-20261013"
+    ],
+    "limits": "独立した事象で共通攻撃者や増加率は立証されない。既存仮説との照合が必要。",
+    "status": "pending",
+    "indicators": [
+      "影響事業者数",
+      "認証情報の二次悪用",
+      "復旧後の漏えい確認",
+      "委託先の認証・分離対策"
+    ]
+  }
+}
