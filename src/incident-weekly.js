@@ -71,7 +71,7 @@
       "international": 1,
       "structural": 3
     },
-    "score": 33,
+    "score": 35,
     "sourceUrls": [
       "https://www.ctc-g.co.jp/company/release/20261216-02207.html"
     ],
