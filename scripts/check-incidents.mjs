@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {incidents,incidentFollowupSummary} from '../src/incident-data.js';
-import {incidentAxes,weightedScore} from '../src/cwri.js';\nimport {calibrateIncidentScore} from '../src/incident-data.js';
+import {incidents,incidentFollowupSummary,calibrateIncidentScore} from '../src/incident-data.js';
+import {incidentAxes,weightedScore} from '../src/cwri.js';
 const ids=new Set();
 assert(incidents.length>=120,'Incident count must be at least 120');
 for(const incident of incidents){
